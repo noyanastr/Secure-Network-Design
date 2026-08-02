@@ -1,31 +1,32 @@
 # Secure Network Design 🛡️
 
-## 📌 Proje Özeti
-Bu proje, kurumsal düzeyde bir ağ güvenlik mimarisini simüle etmek amacıyla oluşturulmuş bir siber güvenlik ev laboratuvarıdır. **pfSense** güvenlik duvarı üzerine inşa edilmiş, **LAN** ve **DMZ** olmak üzere iki izole ağ bölgesi içerir. Ağ trafiğinin derinlemesine analizi ve tehdit tespiti için **Suricata IDS/IPS** entegre edilmiştir.
+## 📌 Project Overview
+This project is a cybersecurity home lab created to simulate an enterprise-grade network security architecture. Built on the **pfSense** firewall, it includes two isolated network zones: **LAN** and **DMZ**. **Suricata IDS/IPS** is integrated for deep network traffic analysis and threat detection.
 
-## 🏗️ Mimari ve Yapılan Çalışmalar
-*   **Ağ Segmentasyonu:** İç ağ (LAN) ve dışarıya açık servisler için izole edilmiş altyapı (DMZ).
-*   **Suricata IDS/IPS Entegrasyonu:** Her iki ağ bacağında (LAN ve DMZ) eşzamanlı çalışan saldırı tespit ve engelleme sistemi.
-*   **Kural Yönetimi (SID Tuning):** Hatalı alarmları (false positive) azaltmak ve ağa yönelik spesifik tehditlere odaklanmak için özel kural yapılandırmaları.
-*   **Tehdit Tespiti ve Loglama:** Kötü amaçlı veya şüpheli ağ trafiğinin anlık olarak yakalanıp alarm üretmesi.
-*   **Dışa Açılım:** Tünelleme (Ngrok/Cloudflare) mimarisine hazır izole web sunucusu ortamı.
+## 🏗️ Architecture & Implementation
+*   **Network Segmentation:** Isolated infrastructure for the internal network (LAN) and externally exposed services (DMZ).
+*   **Suricata IDS/IPS Integration:** Intrusion detection and prevention system running simultaneously on both network interfaces (LAN and DMZ).
+*   **Rule Management (SID Tuning):** Custom rule configurations to reduce false positives and focus on specific network threats.
+*   **Threat Detection & Logging:** Real-time capture and alerting of malicious or suspicious network traffic.
+*   **External Access:** Isolated web server environment ready for tunneling architecture (Ngrok/Cloudflare).
 
-## 📸 Sistemden Görüntüler
+## 📸 System Screenshots
 
-### 1. Suricata Arayüz ve Koruma Durumu
-*(Buraya `Ekran görüntüsü 2026-07-03 005413.png` dosyasını sürükleyip bırak)*
-> **Açıklama:** LAN ve DMZ bacaklarında Suricata'nın aktif olarak yapılandırıldığı arayüz ekranı.
+### 1. Suricata Interface & Protection Status
+*<img width="1023" height="615" alt="Ekran görüntüsü 2026-07-03 005413" src="https://github.com/user-attachments/assets/57767879-072a-4dd3-b0fb-770dc743f62f" />
+*
+> **Description:** Interface screen showing Suricata actively configured on the LAN and DMZ interfaces.
 
-### 2. Kural Yönetimi (SID Overrides)
-*(Buraya `Ekran görüntüsü 2026-07-03 020746.png` dosyasını sürükleyip bırak)*
-> **Açıklama:** Sistemin gereksinimlerine göre etkinleştirilen/devre dışı bırakılan özel tehdit imzaları (SID).
+### 2. Rule Management (SID Overrides)
+*(Drag and drop `Ekran görüntüsü 2026-07-03 020746.png` here)*
+> **Description:** Custom threat signatures (SID) enabled/disabled based on system requirements.
 
-### 3. Tehdit Tespiti ve Log Ekranı
-*(Buraya `Ekran görüntüsü 2026-07-03 022220.png` dosyasını sürükleyip bırak)*
-> **Açıklama:** Suricata'nın yakaladığı şüpheli (ATTACK_RESPONSE) ağ trafiğine ait canlı alarm ve log kayıtları.
+### 3. Threat Detection & Log Screen
+*(Drag and drop `Ekran görüntüsü 2026-07-03 022220.png` here)*
+> **Description:** Live alert and log records of suspicious (ATTACK_RESPONSE) network traffic captured by Suricata.
 
-## 🛠️ Kullanılan Teknolojiler
-*   **pfSense:** Güvenlik Duvarı ve Yönlendirme
-*   **Suricata:** IDS / IPS Motoru
-*   **Kali Linux / Debian:** Yerel servis ve test ortamı
-*   **VirtualBox / VMware:** Sanallaştırma Altyapısı
+## 🛠️ Technologies Used
+*   **pfSense:** Firewall & Routing
+*   **Suricata:** IDS / IPS Engine
+*   **Kali Linux / Debian:** Local service and testing environment
+*   **VirtualBox / VMware:** Virtualization Infrastructure
