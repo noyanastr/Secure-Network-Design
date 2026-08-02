@@ -13,7 +13,7 @@ This project is a cybersecurity home lab created to simulate an enterprise-grade
 ## 📸 System Screenshots
 
 ### 1. Suricata Interface & Protection Status
-*(Drag and drop `Ekran görüntüsü 2026-07-03 005413.png` here)*
+*(Drag and drop `Ekran görüntüsü 2026-07-03 005413.png` here)
 > **Description:** Interface screen showing Suricata actively configured on the LAN and DMZ interfaces.
 
 ### 2. Rule Management (SID Overrides)
