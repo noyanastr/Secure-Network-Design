@@ -13,16 +13,15 @@ This project is a cybersecurity home lab created to simulate an enterprise-grade
 ## 📸 System Screenshots
 
 ### 1. Suricata Interface & Protection Status
-*<img width="1023" height="615" alt="Ekran görüntüsü 2026-07-03 005413" src="https://github.com/user-attachments/assets/57767879-072a-4dd3-b0fb-770dc743f62f" />
-*
+<img width="1023" height="615" alt="Ekran görüntüsü 2026-07-03 005413" src="https://github.com/user-attachments/assets/57767879-072a-4dd3-b0fb-770dc743f62f" />
 > **Description:** Interface screen showing Suricata actively configured on the LAN and DMZ interfaces.
 
 ### 2. Rule Management (SID Overrides)
-*(Drag and drop `Ekran görüntüsü 2026-07-03 020746.png` here)*
+<img width="976" height="615" alt="Ekran görüntüsü 2026-07-03 020746" src="https://github.com/user-attachments/assets/82924c3e-2a07-4cdd-b136-e5630693e100" />
 > **Description:** Custom threat signatures (SID) enabled/disabled based on system requirements.
 
 ### 3. Threat Detection & Log Screen
-*(Drag and drop `Ekran görüntüsü 2026-07-03 022220.png` here)*
+<img width="935" height="442" alt="Ekran görüntüsü 2026-07-03 022220" src="https://github.com/user-attachments/assets/674b5567-c6fb-46bb-b0df-0d6639cb5429" />
 > **Description:** Live alert and log records of suspicious (ATTACK_RESPONSE) network traffic captured by Suricata.
 
 ## 🛠️ Technologies Used
