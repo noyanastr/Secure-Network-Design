@@ -14,7 +14,7 @@ This project is a cybersecurity home lab created to simulate an enterprise-grade
 
 ### 1. Suricata Interface & Protection Status
 <img width="1023" height="615" alt="Ekran görüntüsü 2026-07-03 005413" src="https://github.com/user-attachments/assets/57767879-072a-4dd3-b0fb-770dc743f62f" />
-> **Description:** Interface screen showing Suricata actively configured on the LAN and DMZ interfaces.
+**Description:** Interface screen showing Suricata actively configured on the LAN and DMZ interfaces.
 
 ### 2. Rule Management (SID Overrides)
 <img width="976" height="615" alt="Ekran görüntüsü 2026-07-03 020746" src="https://github.com/user-attachments/assets/82924c3e-2a07-4cdd-b136-e5630693e100" />
